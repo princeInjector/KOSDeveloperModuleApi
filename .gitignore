@@ -1,0 +1,9 @@
+.gradle/
+.idea/
+*.iml
+local.properties
+**/build/
+
+# Keep the generated public Maven repository.
+!maven/
+!maven/**

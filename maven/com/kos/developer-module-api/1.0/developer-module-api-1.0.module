@@ -1,0 +1,78 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.kos",
+    "module": "developer-module-api",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "developer-module-api-1.0.aar",
+          "url": "developer-module-api-1.0.aar",
+          "size": 2492,
+          "sha512": "703f7d5dac36eccda1dc4338b2e50825316986b9faba55b21de4945efce160c7e17807e12dac0f4b4eb1404b07467cc76a5486e35c127c1b12d89e89e794f90b",
+          "sha256": "5239c98a82b09b7cd2defdc2a9767a47394667ccc0aa276eb33366a874300147",
+          "sha1": "cc8310b09ccb1672bdeecb112a80f468221c5f21",
+          "md5": "f468c8a58205a0b0a23990a708620f17"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "developer-module-api-1.0.aar",
+          "url": "developer-module-api-1.0.aar",
+          "size": 2492,
+          "sha512": "703f7d5dac36eccda1dc4338b2e50825316986b9faba55b21de4945efce160c7e17807e12dac0f4b4eb1404b07467cc76a5486e35c127c1b12d89e89e794f90b",
+          "sha256": "5239c98a82b09b7cd2defdc2a9767a47394667ccc0aa276eb33366a874300147",
+          "sha1": "cc8310b09ccb1672bdeecb112a80f468221c5f21",
+          "md5": "f468c8a58205a0b0a23990a708620f17"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "developer-module-api-1.0-sources.jar",
+          "url": "developer-module-api-1.0-sources.jar",
+          "size": 1654,
+          "sha512": "edf7e255a25921a192ceaa54c2bcd20b8d59c248c679b59054828fdba293205a3547bd451234ea09cc6b95ec3d6c845e7a96ddd92fe2f97d0d41eef42459def4",
+          "sha256": "543afab2f6c83ef82e5c33c7daaa786f122c41a5360af4e1f16de169f1051d2c",
+          "sha1": "7240ae9edf39c81013d887603aebb14d866a74c2",
+          "md5": "8017e624beed89c7dd801aa6535789d3"
+        }
+      ]
+    }
+  ]
+}
